@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "co.searchcon/searchcon",
+  "title": "SearchCon",
+  "description": "Ask AI about your Google Search Console, GA4, Bing and page speed data. Read-only, hosted.",
+  "version": "0.1.0",
+  "websiteUrl": "https://searchcon.co/",
+  "icons": [
+    { "src": "https://searchcon.co/static/images/logo-512.png", "mimeType": "image/png", "sizes": ["512x512"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://searchcon.co/mcp" }
+  ]
+}
