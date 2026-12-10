@@ -2,6 +2,8 @@
 
 # SearchCon MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/searchcon-co-d6a9c698/badge.svg)](https://www.tensorblock.co/mcp/servers/searchcon-co-d6a9c698)
+
 Ask Claude, ChatGPT, Codex, Cursor or VS Code about your **Google Search Console**, **Google Analytics 4**, **Bing Webmaster Tools** and **page speed** data, in plain English.
 
 SearchCon is a hosted remote MCP server. There is nothing to install or run, and no API keys to create.
